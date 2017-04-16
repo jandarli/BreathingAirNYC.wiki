@@ -4,7 +4,7 @@ All the data used in this class project for the visualization was sourced online
 
 * [2015 Street Tree Census - Tree Data](https://data.cityofnewyork.us/Environment/2015-Street-Tree-Census-Tree-Data/uvpi-gqnh) - This dataset will be represented in a spatial manner after performing kernel density estimation and integration to obtain a heat map of tree density.
 
-*  [Environment](https://data.cityofnewyork.us/Environment/Air-Quality/c3uy-2p5r) - Data is from surveillance stations throughout NYC. Therefore, the data contains indicators for borough averages and UH42 neighborhoods. 
+*  [Air Quality](https://data.cityofnewyork.us/Environment/Air-Quality/c3uy-2p5r) - Data is from surveillance stations throughout NYC. Therefore, the data contains indicators for borough averages and UH42 neighborhoods. 
 
 * [Traffic Volume Counts (2012-2013)](https://data.cityofnewyork.us/NYC-BigApps/Traffic-Volume-Counts-2012-2013-/p424-amsu)- Data was added from suggestion. It will serve the purpose of adding another layer to the map if incorporated ultimately. 
 
