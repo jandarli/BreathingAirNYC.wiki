@@ -8,6 +8,6 @@ All the data used in this class project for the visualization was sourced online
 
 *  [Fine Particulate Matter](http://a816-dohbesp.nyc.gov/IndicatorPublic/VisualizationData.aspx?id=2023,719b87,91,Summarize) - Data is from surveillance stations throughout NYC for the years 2012 thru to 2014. Therefore, the data contains indicators for Fine Particulate Matter or PM2.5 for neighborhood districts, citywide and boroughs. 
 
-*  [Nitrous Dioxide (NO2)](http://a816-dohbesp.nyc.gov/IndicatorPublic/VisualizationData.aspx?id=2024,719b87,91,Summarize) - Data is from surveillance stations throughout NYC for the years 2012 thru to 2014. Therefore, the data contains indicators for Fine Particulate Matter or PM2.5 for neighborhood districts, citywide and boroughs. 
+*  [Nitrous Dioxide (NO2)](http://a816-dohbesp.nyc.gov/IndicatorPublic/VisualizationData.aspx?id=2025,719b87,91,Summarize) - Data is from surveillance stations throughout NYC for the years 2012 thru to 2014. Therefore, the data contains indicators for Fine Particulate Matter or PM2.5 for neighborhood districts, citywide and boroughs. 
 
 * [Asthma Hospital Discharge ZIP Code Level Data For Counties](https://www.health.ny.gov/statistics/ny_asthma/hosp/zipcode/map.htm) - This data will most likely be incorporated as a pop up when specific area is clicked or another layer that is displayed after the selection of a radio button.
