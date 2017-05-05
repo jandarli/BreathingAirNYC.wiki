@@ -4,8 +4,10 @@ All the data used in this class project for the visualization was sourced online
 
 * [2015 Street Tree Census - Tree Data](https://data.cityofnewyork.us/Environment/2015-Street-Tree-Census-Tree-Data/uvpi-gqnh) - This dataset will be represented in a spatial manner after performing kernel density estimation and integration to obtain a heat map of tree density.
 
-*  [Air Quality](https://data.cityofnewyork.us/Environment/Air-Quality/c3uy-2p5r) - Data is from surveillance stations throughout NYC. Therefore, the data contains indicators for borough averages and UH42 neighborhoods. 
+*  [Black Carbon](http://a816-dohbesp.nyc.gov/IndicatorPublic/VisualizationData.aspx?id=2024,719b87,91,Summarize) - Data is from surveillance stations throughout NYC for the years 2012 thru to 2014. Therefore, the data contains indicators for neighborhood districts, citywide and boroughs. 
 
-* [Traffic Volume Counts (2012-2013)](https://data.cityofnewyork.us/NYC-BigApps/Traffic-Volume-Counts-2012-2013-/p424-amsu)- Data was added from suggestion. It will serve the purpose of adding another layer to the map if incorporated ultimately. 
+*  [Fine Particulate Matter](http://a816-dohbesp.nyc.gov/IndicatorPublic/VisualizationData.aspx?id=2024,719b87,91,Summarize) - Data is from surveillance stations throughout NYC for the years 2012 thru to 2014. Therefore, the data contains indicators for Fine Particulate Matter or PM2.5 for neighborhood districts, citywide and boroughs. 
+
+*  [Nitrous Dioxide (NO2)](http://a816-dohbesp.nyc.gov/IndicatorPublic/VisualizationData.aspx?id=2024,719b87,91,Summarize) - Data is from surveillance stations throughout NYC for the years 2012 thru to 2014. Therefore, the data contains indicators for Fine Particulate Matter or PM2.5 for neighborhood districts, citywide and boroughs. 
 
 * [Asthma Hospital Discharge ZIP Code Level Data For Counties](https://www.health.ny.gov/statistics/ny_asthma/hosp/zipcode/map.htm) - This data will most likely be incorporated as a pop up when specific area is clicked or another layer that is displayed after the selection of a radio button.
